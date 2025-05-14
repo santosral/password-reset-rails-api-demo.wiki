@@ -1,5 +1,3 @@
-# Authentication System Overview
-
 This authentication system combines **JWT** for authentication with **sessions** for tracking user login states and managing session invalidation.
 
 ### Key Features:
