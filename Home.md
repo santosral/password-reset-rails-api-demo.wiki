@@ -1,1 +1,1 @@
-Welcome to the jwt-auth-api wiki!
+Welcome to the password-reset-flow wiki!
